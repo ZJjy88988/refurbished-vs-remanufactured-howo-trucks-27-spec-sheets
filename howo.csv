@@ -1,0 +1,28 @@
+family,layout,body,tier,cab,engine,gearbox,frame,rear_axle,engine_code,gearbox_code,tyre_size,clutch_and_plate,wiring,brake_friction_parts
+HW76,6x4,tractor,A,Repair,Repair kit,Service,Refurb,Service,Brand,HW19712,12R22.5,not_stated,Renew,Yes
+HW76,6x4,tractor,B,Reman,Reman,Reman,Refurb,Service,Brand,HW19712,12R22.5,not_stated,Renew,Yes
+HW76,6x4,tractor,C,Reman,Reman,Reman,New,Reman,not_stated,not_stated,12R22.5,not_stated,Renew,not_stated
+HW76,6x4,tipper,A,Repair,Repair kit,Service,Refurb,Service,Brand,Brand,not_stated,Yes,Check,Yes
+HW76,6x4,tipper,B,Reman,Reman,Reman,Refurb,Service,Brand,Brand,not_stated,Yes,Check,Yes
+HW76,6x4,tipper,C,Reman,Reman,Reman,New,Reman,WD615.47,HW19712,not_stated,not_stated,Renew,not_stated
+HW76,8x4,tipper,A,Repair,Repair kit,Service,Refurb,Service,Brand,Brand,not_stated,Yes,Check,Yes
+HW76,8x4,tipper,B,Reman,Reman,Reman,Refurb,Service,Brand,Brand,not_stated,Yes,Check,Yes
+HW76,8x4,tipper,C,Reman,Reman,Reman,New,Reman,Brand,HW19712,not_stated,not_stated,Renew,not_stated
+NX,6x4,tractor,A,Reman,Repair kit,Service,Refurb,Service,Brand,HW19712,12R22.5,not_stated,Renew,Yes
+NX,6x4,tractor,B,Reman,Reman,Reman,Refurb,Service,Brand,HW19712,12R22.5,not_stated,Renew,Yes
+NX,6x4,tractor,C,Reman,Reman,Reman,New,Reman,Brand,HW19712,12R22.5,not_stated,Renew,not_stated
+NX,6x4,tipper,A,Reman,Repair kit,Service,Refurb,Service,Brand,Brand,12R22.5,Yes,Check,Yes
+NX,6x4,tipper,B,Reman,Reman,Reman,Refurb,Service,Brand,Brand,12R22.5,Yes,Check,Yes
+NX,6x4,tipper,C,Reman,Reman,Reman,New,Reman,WD615.47,HW19712,12R22.5,not_stated,Renew,not_stated
+NX,8x4,tipper,A,Reman,Repair kit,Service,Refurb,Service,Brand,Brand,12R22.5,Yes,Check,Yes
+NX,8x4,tipper,B,Reman,Reman,Reman,Refurb,Service,Brand,Brand,not_stated,Yes,Check,Yes
+NX,8x4,tipper,C,Reman,Reman,Reman,New,Reman,Brand,HW19712,12R22.5,not_stated,Renew,not_stated
+TX,6x4,tractor,A,Reman,Repair kit,Service,Refurb,Service,Brand,HW19712,12R22.5,not_stated,Renew,Yes
+TX,6x4,tractor,B,Reman,Reman,Reman,Refurb,Service,Brand,HW19712,12R22.5,not_stated,Renew,Yes
+TX,6x4,tractor,C,Reman,Reman,Reman,New,Reman,Brand,HW19712,12R22.5,not_stated,Renew,not_stated
+TX,6x4,tipper,A,Reman,Repair kit,Service,Refurb,Service,Brand,Brand,12R22.5,Yes,Check,Yes
+TX,6x4,tipper,B,Reman,Reman,Reman,Refurb,Service,Brand,Brand,12R22.5,Yes,Check,Yes
+TX,6x4,tipper,C,Reman,Reman,Reman,New,Reman,WD615.47,HW19712,12R22.5,not_stated,Renew,not_stated
+TX,8x4,tipper,A,Reman,Repair kit,Service,Refurb,Service,Brand,Brand,12R22.5,Yes,Check,Yes
+TX,8x4,tipper,B,Reman,Reman,Reman,Refurb,Service,Brand,Brand,not_stated,Yes,Check,Yes
+TX,8x4,tipper,C,Reman,Reman,Reman,New,Reman,Brand,HW19712,12R22.5,not_stated,Renew,not_stated
